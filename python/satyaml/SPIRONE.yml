@@ -1,5 +1,5 @@
 name: SPIRONE
-norad: 98492
+norad: 66657
 data:
   &tlm Telemetry:
     telemetry: ax25
