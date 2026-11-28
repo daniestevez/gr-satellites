@@ -1,5 +1,5 @@
 name: K-HERO
-norad: 98489
+norad: 66660
 data:
   &tlm Telemetry:
     telemetry: csp
