@@ -1,5 +1,5 @@
 name: AEPEX
-norad: 98864
+norad: 68506
 data:
   &tlm Telemetry:
     telemetry: aepex_70cm
