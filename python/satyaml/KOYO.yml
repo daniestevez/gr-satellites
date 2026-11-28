@@ -1,5 +1,5 @@
 name: KOYO
-norad: 98273
+norad: 69916
 data:
   &tlm Telemetry:
     telemetry: koyo
