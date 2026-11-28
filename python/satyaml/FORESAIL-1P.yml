@@ -1,5 +1,5 @@
 name: FORESAIL-1P
-norad: 98467
+norad: 66778
 data:
   &tlm Telemetry:
     unknown
