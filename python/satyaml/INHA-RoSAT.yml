@@ -1,5 +1,5 @@
 name: INHA-RoSAT
-norad: 98490
+norad: 66653
 data:
   &tlm Telemetry:
     unknown
