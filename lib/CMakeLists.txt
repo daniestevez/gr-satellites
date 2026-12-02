@@ -74,6 +74,7 @@ list(APPEND satellites_sources
     pdu_length_filter_impl.cc
     pdu_scrambler_impl.cc
     phase_unwrap_impl.cc
+    pn_ranging_sync_impl.cc
     randomizer.c
     selector_impl.cc
     time_dependent_delay_impl.cc

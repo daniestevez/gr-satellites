@@ -1,0 +1,60 @@
+id: satellites_pn_ranging_sync
+label: PN Ranging Sync
+category: '[Satellites]/Synchronizers'
+
+templates:
+  imports: import satellites
+  make: satellites.pn_ranging_sync(${samples_per_chip}, ${chips_per_integration}, ${loop_bandwidth}, ${max_deviation})
+
+parameters:
+- id: samples_per_chip
+  label: Samples per chip
+  dtype: float
+- id: chips_per_integration
+  label: Chips per integration
+  dtype: int
+- id: loop_bandwidth
+  label: Loop bandwidth
+  dtype: float
+- id: max_deviation
+  label: Maximum deviation
+  dtype: float
+
+inputs:
+- domain: stream
+  dtype: float
+
+outputs:
+- domain: stream
+  label: in_phase
+  dtype: float
+- domain: stream
+  label: quadrature
+  dtype: float
+- domain: stream
+  label: pn_codes
+  dtype: float
+  vlen: 75
+- domain: stream
+  label: sample_time
+  dtype: int
+- domain: stream
+  label: clock_phase
+  dtype: float
+
+documentation: |-
+    This tracks the ranging clock of a CCSDS PN ranging signal and computes correlations
+    with the PN component codes.
+
+    Input:
+        A stream of real samples
+    Output:
+        In phase and quadrature correlations with the ranging clock,
+        correlations with the component codes, timestamps and clock phase.
+
+    Parameters:
+        Samples per chip: number of samples per chip
+        Chips per integration: number of chips per integration
+        Loop bandwidth: loop bandwidth, with respect to the integration time
+
+file_format: 1
