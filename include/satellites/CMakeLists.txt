@@ -53,6 +53,7 @@ install(FILES
     pdu_length_filter.h
     pdu_scrambler.h
     phase_unwrap.h
+    pn_ranging_sync.h
     selector.h
     time_dependent_delay.h
     u482c_decode.h
