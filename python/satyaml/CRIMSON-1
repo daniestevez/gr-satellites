@@ -1,0 +1,13 @@
+name: CRIMSON-1
+norad: 100892
+data:
+  &tlm AX25 Telemetry:
+    telemetry: ax25
+transmitters:
+  2k4 BPSK AX.25 G3RUH downlink:
+    frequency: 437.125e+6
+    modulation: BPSK
+    baudrate: 2400
+    framing: AX.25 G3RUH
+    data:
+    - *tlm
