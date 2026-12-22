@@ -6,17 +6,17 @@
 #
 alabaster==1.0.0
     # via sphinx
-babel==2.18.0
+babel==2.19.0
     # via sphinx
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-docutils==0.22.4
+docutils==0.23.2
     # via
     #   sphinx
     #   sphinx-rtd-theme
-idna==3.20
+idna==3.22
     # via requests
 imagesize==2.0.1
     # via sphinx
@@ -24,7 +24,7 @@ jinja2==3.1.6
     # via sphinx
 markupsafe==3.0.4
     # via jinja2
-packaging==26.3
+packaging==26.4
     # via sphinx
 pygments==2.21.0
     # via sphinx
@@ -32,14 +32,14 @@ requests==2.34.2
     # via sphinx
 roman-numerals==4.1.0
     # via sphinx
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
 sphinx==9.2.0
     # via
     #   -r requirements.in
     #   sphinx-rtd-theme
     #   sphinxcontrib-jquery
-sphinx-rtd-theme==3.1.0
+sphinx-rtd-theme==3.1.1
     # via -r requirements.in
 sphinxcontrib-applehelp==2.0.0
     # via sphinx
@@ -55,5 +55,5 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
